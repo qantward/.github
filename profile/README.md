@@ -10,6 +10,15 @@ Can your website be restored from its latest backup? Which decisions should an A
 - **Svenska** · [Kunskapscenter](https://qantward.com/se/kunskap/) · [Tjänster och priser](https://qantward.com/se/priser/) · [Kontakta QANTWARD](https://qantward.com/se/kontakt/)
 - **English** · [Knowledge centre](https://qantward.com/knowledge/) · [Services and pricing](https://qantward.com/pricing/) · [Contact QANTWARD](https://qantward.com/contact/)
 
+## Sprawa pod kontrolą · Interactive prototype
+
+**PL · Czy moje pismo dotarło?** Marta zatwierdza odpowiedź raz. Gdy potwierdzenie się opóźnia, aplikacja sprawdza odbiór tej samej wysyłki. Marta widzi, że oświadczenie dotarło i że wciąż czeka na decyzję o karcie mieszkańca.
+
+**EN · Did my document arrive?** Marta approves one reply. When the receipt is delayed, the app checks the same submission twice. The receipt confirms delivery while the decision on her resident card is still pending.
+
+[Otwórz pokaz po polsku · Try the demo in Polish](https://qantward.com/sprawa/)  
+Niezależna symulacja na fikcyjnych danych · Independent simulation with fictional data.
+
 ## What a review finding looks like
 
 *Fictional example from a website review.*
