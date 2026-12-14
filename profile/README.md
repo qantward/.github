@@ -12,9 +12,11 @@ Can your website be restored from its latest backup? Which decisions should an A
 
 ## Sprawa pod kontrolą · Interactive prototype
 
-**PL · Czy moje pismo dotarło?** Marta zatwierdza odpowiedź raz. Gdy potwierdzenie się opóźnia, aplikacja sprawdza odbiór tej samej wysyłki. Marta widzi, że oświadczenie dotarło i że wciąż czeka na decyzję o karcie mieszkańca.
+[![Sprawa pod kontrolą. Jedna wysyłka, dwa sprawdzenia, jeden numer. Ekran potwierdzenia odbioru w pokazie QANTWARD.](https://raw.githubusercontent.com/qantward/.github/main/profile/sprawa-pod-kontrola.png)](https://qantward.com/sprawa/)
 
-**EN · Did my document arrive?** Marta approves one reply. When the receipt is delayed, the app checks the same submission twice. The receipt confirms delivery while the decision on her resident card is still pending.
+**PL · Czy moje pismo dotarło?** Marta zatwierdza odpowiedź jednym przyciskiem. Gdy brakuje potwierdzenia, aplikacja dwukrotnie sprawdza odbiór tej samej wysyłki. Marta widzi, że oświadczenie dotarło i że na decyzję o karcie mieszkańca trzeba jeszcze poczekać.
+
+**EN · Did my document arrive?** Marta approves her reply with one tap. When the receipt is delayed, the app checks the same submission twice. Marta sees that her document arrived and that the decision on her resident card is still pending.
 
 [Otwórz pokaz po polsku · Try the demo in Polish](https://qantward.com/sprawa/)  
 Niezależna symulacja na fikcyjnych danych · Independent simulation with fictional data.
